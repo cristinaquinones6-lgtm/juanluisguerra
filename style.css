@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+nav {
+  background-color: purple;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+nav a:link {
+  color: white;
+  font-family: Papyrus;
+  font-size: 20px;
+}
+nav a:hover {
+  color: pink;
+}
+.galeria {
+  width:200px;
+}
